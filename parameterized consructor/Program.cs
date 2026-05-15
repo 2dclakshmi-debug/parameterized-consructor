@@ -6,28 +6,28 @@ using System.Threading.Tasks;
 
 namespace parameterized_consructor
 {
-    class Employee
+    class Student
     {
-        int Eid;
-        string Ename;
-        double Esal;
-        public Employee()
+        int Sid;
+        string Sname;
+        int Sage;
+        public Student()
         {
-            Eid = 1;
-            Ename = "Ramu";
-            Esal = 1000000;
+            Sid = 1;
+            Sname = "Ramu";
+            Sage = 18;
         }
-        public Employee(int eid,string ename,double esal)
+        public Student(int sid,string sname,int sage)
         {
-            Eid = eid;
-            Ename = ename;
-            Esal = esal;
+            Sid = sid;
+            Sname = sname;
+            Sage = sage;
         }
-        public void DisplayEmployeeDetails()
+        public void DisplayStudentDetails()
         {
-            Console.WriteLine("Employee id is :" + Eid);
-            Console.WriteLine("Employee name is :"+Ename);
-            Console.WriteLine("Employee salary is :"+Esal);
+            Console.WriteLine("Student id is :" + Sid);
+            Console.WriteLine("Student name is :"+Sname);
+            Console.WriteLine("Student Age is :"+Sage);
         }
     }
 
@@ -37,14 +37,14 @@ namespace parameterized_consructor
         {
             Console.WriteLine("User defined default constructor values");
             Console.WriteLine("---------------------------------------");
-            Employee emp = new Employee();
-            emp.DisplayEmployeeDetails();
+            Student std = new Student();
+            std.DisplayStudentDetails();
             Console.WriteLine("                                       ");
             Console.WriteLine("                                       ");
             Console.WriteLine("Parameterized constructor values");
             Console.WriteLine("--------------------------------");
-            Employee e=new Employee(101,"Ravi",300000);
-            e.DisplayEmployeeDetails();
+            Student s=new Student(101,"Ravi",23);
+            s.DisplayStudentDetails();
 
 
 
